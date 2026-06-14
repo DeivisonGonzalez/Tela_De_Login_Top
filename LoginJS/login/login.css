@@ -1,0 +1,102 @@
+body {
+    font-family: "Black Ops One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+
+.nanami_praia {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+
+.container {
+    position: relative;
+    z-index: 1;
+    width: 350px;
+    padding: 40px;
+    background: rgba(128, 120, 120, 0.4);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(68, 0, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+
+h1 {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin-bottom: 40px;
+    font-size: 3rem;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+
+label {
+    color: rgb(217, 255, 0);
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+
+input[type="email"],
+input[type="password"] 
+{
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+    transform: scale(1.02);
+    box-shadow: 0 0 10px rgba(68, 0, 255, 0.7);
+
+
+}
+button {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1d59db, #bcd81d);
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    font-weight: bold;
+    font-family: "Black Ops One", system-ui;
+    cursor: pointer;
+    transition: 1s;
+
+
+}
+button:hover {
+    box-shadow: 0 5px 15px rgba(0, 70, 223, 0.5);
+
+
+}
+#mensagem {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+    color: white;
+}

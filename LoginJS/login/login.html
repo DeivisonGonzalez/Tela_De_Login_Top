@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./login.css">
+    <link rel="shortcut icon" href="Gatito.png" type="image/png">
+    <title>Login</title>
+
+</head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+<body>
+     <video autoplay loop muted class="nanami_praia">
+        <source src="./Nanami_Na_Praia.mp4" type="video/mp4">
+    </video>
+    <div class="container">
+
+        <h1>Login</h1>
+        <form>
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="Digita teu email rapaiz">
+            <br><br>
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" placeholder="Digita tua senha rapaiz">
+            <br><br>
+            <button type="button" onclick="login()">Entrar</button>
+            <p id="mensagem"></p>
+        </form>
+    </div>
+
+
+
+     <script src="./login.js"></script>
+</body>
+</html>
